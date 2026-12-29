@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DemoSift AI: Tested AI Tool Stack</title>
+  <meta name="description" content="Independent hands-on AI software tests and clear tool picks for creators and solo builders.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">DemoSift AI</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#stack">Directory</a>
+        <a href="#stacks">Starter stacks</a>
+        <a href="#method">How we test</a>
+        <a class="btn--nav" data-channel-link href="https://youtube.com">YouTube channel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>AI tools tested on real work</h1>
+          <p class="lead">Hands-on video demos and clear picks for creators and solo builders.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#stack">Browse tested stack</a>
+            <a class="btn btn--secondary" data-channel-link href="https://youtube.com">Watch demos on YouTube</a>
+          </div>
+        </div>
+
+        <aside class="hero__plate" aria-label="Testing scope">
+          <div class="hero__plate-head">Bench scope</div>
+          <ul class="meta-list">
+            <li><span class="meta-list__k">Format</span><span class="meta-list__v">Unscripted live runs on real projects</span></li>
+            <li><span class="meta-list__k">Categories</span><span class="meta-list__v">Video, voice, workflow automation, web</span></li>
+            <li><span class="meta-list__k">Funding</span><span class="meta-list__v">Reader-supported affiliate links, disclosed plainly</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section__head">
+          <h2>Tested tool directory</h2>
+          <p class="section__sub">Filter by workflow. Every entry links to the tool we run on screen.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter tools by category">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All tools</button>
+          <button class="filter-btn" type="button" data-filter="video" aria-pressed="false">Video</button>
+          <button class="filter-btn" type="button" data-filter="voice" aria-pressed="false">Voice</button>
+          <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web and growth</button>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Category</th>
+                <th scope="col">Best job</th>
+                <th scope="col">Pricing model</th>
+                <th scope="col">Link</th>
+              </tr>
+            </thead>
+            <tbody id="tool-rows">
+              <tr data-cat="voice">
+                <td class="tool-name">ElevenLabs</td>
+                <td class="tool-cat">Voice</td>
+                <td>Narration, dubbing and custom voice synthesis</td>
+                <td class="tool-price num">Free tier + paid plans</td>
+                <td><a class="tool-link" data-tool="elevenlabs" href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer sponsored">Open ElevenLabs</a></td>
+              </tr>
+              <tr data-cat="video">
+                <td class="tool-name">OpusClip</td>
+                <td class="tool-cat">Video</td>
+                <td>Splitting long recordings into vertical clips</td>
+                <td class="tool-price num">Free tier + monthly</td>
+                <td><a class="tool-link" data-tool="opusclip" href="https://www.opus.pro" target="_blank" rel="noopener noreferrer sponsored">Open OpusClip</a></td>
+              </tr>
+              <tr data-cat="video">
+                <td class="tool-name">Submagic</td>
+                <td class="tool-cat">Video</td>
+                <td>Fast animated captions and B-roll for short clips</td>
+                <td class="tool-price num">Monthly subscription</td>
+                <td><a class="tool-link" data-tool="submagic" href="https://www.submagic.co" target="_blank" rel="noopener noreferrer sponsored">Open Submagic</a></td>
+              </tr>
+              <tr data-cat="video">
+                <td class="tool-name">HeyGen</td>
+                <td class="tool-cat">Video</td>
+                <td>Video translation and presenter avatars</td>
+                <td class="tool-price num">Free tier + monthly</td>
+                <td><a class="tool-link" data-tool="heygen" href="https://www.heygen.com" target="_blank" rel="noopener noreferrer sponsored">Open HeyGen</a></td>
+              </tr>
+              <tr data-cat="video">
+                <td class="tool-name">Fliki</td>
+                <td class="tool-cat">Video</td>
+                <td>Script-to-video drafts with voiceover</td>
+                <td class="tool-price num">Free tier + monthly</td>
+                <td><a class="tool-link" data-tool="fliki" href="https://fliki.ai" target="_blank" rel="noopener noreferrer sponsored">Open Fliki</a></td>
+              </tr>
+              <tr data-cat="automation">
+                <td class="tool-name">Make</td>
+                <td class="tool-cat">Automation</td>
+                <td>Visual multi-app workflows without backend setup</td>
+                <td class="tool-price num">Free tier + operations</td>
+                <td><a class="tool-link" data-tool="make" href="https://www.make.com" target="_blank" rel="noopener noreferrer sponsored">Open Make</a></td>
+              </tr>
+              <tr data-cat="automation">
+                <td class="tool-name">n8n Cloud</td>
+                <td class="tool-cat">Automation</td>
+                <td>AI agent pipelines with code nodes and webhooks</td>
+                <td class="tool-price num">Cloud or self-hosted</td>
+                <td><a class="tool-link" data-tool="n8n" href="https://n8n.io" target="_blank" rel="noopener noreferrer sponsored">Open n8n</a></td>
+              </tr>
+              <tr data-cat="web">
+                <td class="tool-name">AdCreative.ai</td>
+                <td class="tool-cat">Web and growth</td>
+                <td>Batch ad banners and social creative variations</td>
+                <td class="tool-price num">Trial + monthly</td>
+                <td><a class="tool-link" data-tool="adcreative" href="https://www.adcreative.ai" target="_blank" rel="noopener noreferrer sponsored">Open AdCreative</a></td>
+              </tr>
+              <tr data-cat="web">
+                <td class="tool-name">vidIQ</td>
+                <td class="tool-cat">Web and growth</td>
+                <td>YouTube search research, outliers and title checks</td>
+                <td class="tool-price num">Free tier + monthly</td>
+                <td><a class="tool-link" data-tool="vidiq" href="https://vidiq.com" target="_blank" rel="noopener noreferrer sponsored">Open vidIQ</a></td>
+              </tr>
+              <tr data-cat="web">
+                <td class="tool-name">Hostinger</td>
+                <td class="tool-cat">Web and growth</td>
+                <td>Fast hosting and quick landing pages for tool hubs</td>
+                <td class="tool-price num">Annual hosting plans</td>
+                <td><a class="tool-link" data-tool="hostinger" href="https://www.hostinger.com" target="_blank" rel="noopener noreferrer sponsored">Open Hostinger</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cast" id="stacks">
+      <div class="container">
+        <div class="section__head">
+          <h2>Two starter stacks</h2>
+          <p class="section__sub">Pick the kit that matches the job instead of paying for ten overlapping apps.</p>
+        </div>
+
+        <div class="plates">
+          <article class="plate">
+            <h3>Creator video stack</h3>
+            <ul class="plate-rows">
+              <li><span class="plate-rows__k">Voice</span><span class="plate-rows__v">ElevenLabs for primary narration and multilingual dubs</span></li>
+              <li><span class="plate-rows__k">Clipping</span><span class="plate-rows__v">OpusClip and Submagic for short-form repurposing</span></li>
+              <li><span class="plate-rows__k">Research</span><span class="plate-rows__v">vidIQ for topic demand before recording</span></li>
+            </ul>
+            <div class="plate__foot">
+              <a class="btn btn--primary" href="#stack" data-jump-filter="video">Show video tools</a>
+            </div>
+          </article>
+
+          <article class="plate">
+            <h3>Solo builder stack</h3>
+            <ul class="plate-rows">
+              <li><span class="plate-rows__k">Pipelines</span><span class="plate-rows__v">n8n Cloud or Make for connecting APIs and agents</span></li>
+              <li><span class="plate-rows__k">Site</span><span class="plate-rows__v">Hostinger for fast standalone landing pages</span></li>
+              <li><span class="plate-rows__k">Creatives</span><span class="plate-rows__v">AdCreative.ai for quick campaign asset tests</span></li>
+            </ul>
+            <div class="plate__foot">
+              <a class="btn btn--secondary" href="#stack" data-jump-filter="automation">Show automation tools</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="method">
+      <div class="container">
+        <div class="section__head">
+          <h2>How DemoSift tests</h2>
+          <p class="section__sub">No recycled press releases. Every tool goes through the same three checks on video.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <h3>Real task</h3>
+            <p>We test on an actual export, automation run or script instead of default demo prompts.</p>
+          </div>
+          <div class="step">
+            <h3>True cost</h3>
+            <p>We check credit burn, export watermarks and real monthly spend before recommending a tier.</p>
+          </div>
+          <div class="step">
+            <h3>Plain verdict</h3>
+            <p>We name who should buy it, who should skip it and what breaks first under load.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="container statement__inner">
+        <h2>Tested on screen before it gets a link</h2>
+        <a class="btn btn--primary" data-channel-link href="https://youtube.com">Watch DemoSift AI</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__mast">DemoSift AI</div>
+      <div class="footer__grid">
+        <div class="footer__links">
+          <a href="#stack">Directory</a>
+          <a href="#stacks">Starter stacks</a>
+          <a href="#method">How we test</a>
+          <a href="mailto:demosiftai@gmail.com" data-contact-link>demosiftai@gmail.com</a>
+        </div>
+        <p class="footer__note">Affiliate disclosure: Some links on this page are affiliate links. If you sign up through them, DemoSift AI may earn a commission at no extra cost to you.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Paste your real YouTube URL, contact email and approved affiliate URLs here.
+    const AFFILIATE_LINKS = {
+      channel: "https://www.youtube.com/@DemoSiftHQ",
+      contactEmail: "demosiftai@gmail.com",
+      tools: {
+        elevenlabs: "https://elevenlabs.io",
+        opusclip: "https://www.opus.pro",
+        submagic: "https://www.submagic.co",
+        heygen: "https://www.heygen.com",
+        fliki: "https://fliki.ai",
+        make: "https://www.make.com",
+        n8n: "https://n8n.io",
+        adcreative: "https://www.adcreative.ai",
+        vidiq: "https://vidiq.com",
+        hostinger: "https://www.hostinger.com"
+      }
+    };
+
+    document.querySelectorAll("[data-channel-link]").forEach((el) => {
+      el.href = AFFILIATE_LINKS.channel;
+    });
+    const contactEl = document.querySelector("[data-contact-link]");
+    if (contactEl) {
+      contactEl.href = "mailto:" + AFFILIATE_LINKS.contactEmail;
+      contactEl.textContent = AFFILIATE_LINKS.contactEmail;
+    }
+    document.querySelectorAll("[data-tool]").forEach((el) => {
+      const url = AFFILIATE_LINKS.tools[el.dataset.tool];
+      if (url) el.href = url;
+    });
+
+    const buttons = document.querySelectorAll(".filter-btn");
+    const rows = document.querySelectorAll("#tool-rows tr");
+    function applyFilter(cat) {
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === cat)));
+      rows.forEach((r) => {
+        r.hidden = cat !== "all" && r.dataset.cat !== cat;
+      });
+    }
+    buttons.forEach((btn) => btn.addEventListener("click", () => applyFilter(btn.dataset.filter)));
+    document.querySelectorAll("[data-jump-filter]").forEach((el) => {
+      el.addEventListener("click", () => applyFilter(el.dataset.jumpFilter));
+    });
+  </script>
+</body>
+</html>
